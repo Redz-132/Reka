@@ -1,0 +1,175 @@
+/* REKA visual cleanup — calmer typography, reduced decoration, and a green accent palette. */
+:root,
+html[data-era="2035"] {
+  --font-display: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --amber-500: #2F8067;
+  --amber-300: #91C5A9;
+  --amber-100: #E5F2E9;
+  --accent-highlight: #BFE3D0;
+  --era-badge-bg: #E2F0E7;
+  --era-badge-text: #245542;
+  --line: #D5E3D9;
+  --line-strong: #B6CCBE;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.025em !important;
+}
+
+strong, b,
+.btn-tactile,
+.nav-links a,
+.mode-btn,
+.metric-tag,
+.result-label,
+.mono-tag,
+.mono-num,
+.banner-action,
+.compare-year-callout {
+  font-weight: 600 !important;
+}
+
+p, li, label {
+  font-weight: 400;
+}
+
+::selection {
+  background: #2F8067;
+  color: #FFFFFF;
+}
+
+/* Replace the previous yellow controls and highlights with muted green. */
+.word-rotator-btn {
+  background: #2F8067 !important;
+  border-color: #286C58 !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+}
+.word-rotator-btn:hover {
+  background: #286C58 !important;
+}
+.btn-accent {
+  background: #2F8067 !important;
+  border-color: #2F8067 !important;
+  color: #FFFFFF !important;
+}
+.compare-year-callout {
+  background: #DDEFE5 !important;
+  border-color: #A8CDB8 !important;
+  color: #214B3C !important;
+  box-shadow: none !important;
+}
+.ba-stage.is-dragging .ba-knob {
+  background: #2F8067 !important;
+  color: #FFFFFF !important;
+}
+.ba-legend-before i,
+.ba-badge-left i {
+  background: #C97A61 !important;
+  color: #C97A61 !important;
+}
+.sim-impact-card::after {
+  background: linear-gradient(90deg, #2F8067, #9BC9AE) !important;
+}
+.sim-era-chip[data-era="2026"] {
+  background: #E8EEEB !important;
+  border-color: #CFDAD4 !important;
+}
+.sim-image-caption span,
+.sim-scene-frame[data-era="2026"] .sim-image-caption span {
+  color: #527568 !important;
+}
+
+/* A little more depth in the hero, without adding extra ornaments. */
+.hero-section {
+  min-height: 620px;
+  background: #EEF5F0 !important;
+}
+.hero-section::before {
+  background-image:
+    radial-gradient(ellipse at 12% 88%, rgba(127, 184, 148, .22) 0%, rgba(127, 184, 148, 0) 42%),
+    radial-gradient(ellipse at 82% 12%, rgba(184, 218, 196, .22) 0%, rgba(184, 218, 196, 0) 34%),
+    linear-gradient(90deg, rgba(239, 246, 240, .96) 0%, rgba(239, 246, 240, .90) 31%, rgba(239, 246, 240, .68) 48%, rgba(239, 246, 240, .16) 76%, rgba(239, 246, 240, .05) 100%),
+    url("../assets/reka-hero-city-2d.webp") !important;
+  background-size: cover, cover, cover, min(100vw, 1650px) auto !important;
+  background-repeat: no-repeat !important;
+  background-position: center, center, center, right 44% !important;
+}
+.hero-title {
+  font-weight: 650 !important;
+}
+.tag-pill,
+.hero-metrics,
+.hero-pillar-banner,
+.hero-visual-card {
+  box-shadow: 0 2px 9px rgba(8, 24, 56, .06) !important;
+}
+.hero-visual-card {
+  border-color: rgba(21, 54, 45, .55) !important;
+}
+
+/* Reduce visual noise: smaller shadows, calmer corners, no celebratory confetti. */
+#confetti-layer,
+.confetti-layer {
+  display: none !important;
+}
+.btn-tactile {
+  border-radius: 11px !important;
+  box-shadow: none !important;
+}
+.btn-tactile:hover,
+.btn-tactile:active {
+  box-shadow: none !important;
+}
+.pilar-dashboard-bar,
+.sim-stage-card,
+.sim-controls-card,
+.roadmap-card,
+.commit-form-card,
+.canvas-preview-card,
+.verify-box,
+.scale-card,
+.compare-visual-card,
+.delta-card {
+  box-shadow: 0 2px 9px rgba(8, 24, 56, .06) !important;
+}
+.section-alt {
+  border-top-width: 1px !important;
+  border-bottom-width: 1px !important;
+}
+
+@media (max-width: 760px) {
+  .hero-section {
+    min-height: 0;
+  }
+  .hero-section::before {
+    background-image:
+      radial-gradient(ellipse at 15% 90%, rgba(127, 184, 148, .18) 0%, rgba(127, 184, 148, 0) 44%),
+      linear-gradient(180deg, rgba(239, 246, 240, .96) 0%, rgba(239, 246, 240, .88) 56%, rgba(239, 246, 240, .48) 100%),
+      url("../assets/reka-hero-city-2d.webp") !important;
+    background-size: cover, cover, auto 100% !important;
+    background-position: center, center, right bottom !important;
+  }
+}
+
+#era-bonus-pill {
+  background: #E5F2E9 !important;
+  border-color: #C5DCCB !important;
+  color: #355B49 !important;
+  box-shadow: none !important;
+}
+
+#simulator.section::before,
+#simulator.section::after {
+  display: none !important;
+}

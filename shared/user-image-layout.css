@@ -1,0 +1,89 @@
+/* User-supplied Canva assets: full-bleed hero and uncluttered single-column layout. */
+.hero-section {
+  min-height: clamp(570px, 68vh, 740px) !important;
+  padding: clamp(2.1rem, 4vh, 3.6rem) 0 !important;
+  background: #eef4ef !important;
+}
+
+.hero-section::before {
+  background-image:
+    linear-gradient(90deg,
+      rgba(239, 246, 240, .94) 0%,
+      rgba(239, 246, 240, .88) 30%,
+      rgba(239, 246, 240, .62) 51%,
+      rgba(239, 246, 240, .20) 75%,
+      rgba(239, 246, 240, .08) 100%),
+    url("../assets/hero.jpg") !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center 54% !important;
+  opacity: 1 !important;
+}
+
+.hero-grid {
+  display: block !important;
+  width: min(1468px, calc(100% - 64px)) !important;
+  min-height: clamp(500px, 60vh, 650px);
+  align-content: center;
+}
+
+.hero-content {
+  width: min(780px, 60%);
+  max-width: 780px;
+  padding: clamp(.6rem, 1.8vw, 1.5rem) 0 !important;
+}
+
+.hero-metrics {
+  max-width: 760px;
+}
+
+.hero-visual-column,
+.hero-visual-card,
+.hero-map-art,
+.map-image-link {
+  display: none !important;
+}
+
+/* Preserve readable text while allowing more of the submitted image to show. */
+@media (max-width: 980px) {
+  .hero-section {
+    min-height: 0 !important;
+  }
+  .hero-section::before {
+    background-image:
+      linear-gradient(180deg,
+        rgba(239, 246, 240, .93) 0%,
+        rgba(239, 246, 240, .87) 48%,
+        rgba(239, 246, 240, .60) 100%),
+      url("../assets/hero.jpg") !important;
+    background-position: center 54% !important;
+  }
+  .hero-grid {
+    min-height: 0;
+    width: min(900px, calc(100% - 40px)) !important;
+  }
+  .hero-content {
+    width: min(760px, 100%);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 1.6rem 0 1.9rem !important;
+  }
+  .hero-section::before {
+    background-image:
+      linear-gradient(180deg,
+        rgba(239, 246, 240, .95) 0%,
+        rgba(239, 246, 240, .88) 55%,
+        rgba(239, 246, 240, .70) 100%),
+      url("../assets/hero.jpg") !important;
+    background-position: center 52% !important;
+  }
+  .hero-grid {
+    width: calc(100% - 32px) !important;
+  }
+  .hero-content {
+    width: 100%;
+  }
+}

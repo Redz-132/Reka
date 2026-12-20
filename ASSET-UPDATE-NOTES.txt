@@ -1,0 +1,21 @@
+Pembaruan aset visual REKA — revisi Canva terbaru (20 Desember 2026)
+
+Hero / beranda
+- hero.jpg terbaru dari Canva dipakai sebagai background penuh di belakang teks hero.
+- Kartu peta/gambar crop besar di sisi kanan hero tetap disembunyikan; tidak ada foto terpisah yang menutupi background.
+
+Enam Pilar Aksi
+- Pilar 1 Bank Sampah Digital: bank sampah digital.jpg.
+- Pilar 2 Energi: SOLAR PANEL2.jpg.
+- Pilar 3 Kantin & Kompos: tempat sampah kompos.jpg.
+- Pilar 4 Mobilitas / Bike-Bus: sepeda.jpg (sesuai revisi: gunakan visual sepeda).
+- Pilar 5 Konservasi Air: panenairhujan.jpg.
+- Pilar 6 Smart IoT: aqi.jpg.
+
+Bandingkan Kota dan Lab Simulasi
+- Kondisi 2026: bandingkan-kotor.png.
+- Kondisi 2035: bandingkan-bersih.png.
+- Visual perbandingan dan simulator memakai aset terbaru melalui path WebP yang sama, sehingga semua tampilan ikut diperbarui.
+
+Semua file sumber asli dari ZIP Canva revisi terbaru disimpan di assets/canva-source/.
+Kode, fungsi interaktif, perhitungan, dan isi utama website tidak diubah pada pembaruan aset ini.

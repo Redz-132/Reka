@@ -16,8 +16,8 @@
   let cardTheme = 'emerald';
 
   const themes = {
-    emerald:    { header: '#1B6B3A', header2: '#0C3F22', badge: '#F8B828', bg: '#F5F8EE', tint: 'rgba(27,107,58,0.09)', accent: '#1B6B3A' },
-    terracotta: { header: '#C84B31', header2: '#8F2F1B', badge: '#F8B828', bg: '#FBF6EF', tint: 'rgba(200,75,49,0.09)',  accent: '#C84B31' },
+    emerald:    { header: '#1B6B3A', header2: '#0C3F22', badge: '#BFE3D0', bg: '#F5F8EE', tint: 'rgba(27,107,58,0.09)', accent: '#1B6B3A' },
+    terracotta: { header: '#C84B31', header2: '#8F2F1B', badge: '#BFE3D0', bg: '#FBF6EF', tint: 'rgba(200,75,49,0.09)',  accent: '#C84B31' },
     obsidian:   { header: '#16306B', header2: '#081838', badge: '#98D848', bg: '#F4F2EB', tint: 'rgba(8,24,56,0.07)',    accent: '#0868C8' }
   };
 
@@ -407,7 +407,7 @@
 
   function spawnLeafBurst(originX, originY) {
     if (!confettiLayer) return;
-    const colors = ['#0868C8', '#98D848', '#F8B828', '#1B6B3A'];
+    const colors = ['#2F8067', '#98C7A9', '#BFE3D0', '#1B6B3A'];
     for (let i = 0; i < 28; i++) {
       const leaf = document.createElement('div');
       const angle = (Math.PI * 2 * i) / 28;

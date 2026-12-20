@@ -166,7 +166,7 @@ const SimulatorState = {
       badge.style.background = '#98D848';
     } else if (score >= 40) {
       badge.textContent = 'Transisi hijau';
-      badge.style.background = '#F8B828';
+      badge.style.background = '#DDEFE5';
     } else {
       badge.textContent = 'Emisi tinggi';
       badge.style.background = '#EE7D63';
